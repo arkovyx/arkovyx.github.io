@@ -67,9 +67,10 @@ I am **Junaid**. I go by **arkovyx** online. I am a high school student who got 
 
 Most of my free time goes into the terminal. I read more documentation than fiction. After a small interval of time, i take my setup apart and put it together a little differently. It's not a productive thing - It's just what i do when I'm bored.
 
-- Blog → [```  ```](/blog)
-- Nanolog → [```  ```](/nanolog)
-- Dotfiles → [``` 󰉋 ```](https://github.com/arkovyx/dotfiles)
+- My blogs → [```  ```](/blog)
+- My nanologs → [```  ```](/nanolog)
+- My dotfiles → [``` 󰉋 ```]("https://github.com/arkovyx/dotfiles")
+- My custom quickshell configs, Tzeuk → [``` 󰉋 ```]("https://github.com/arkovyx/tzeuk")
 
 ---
 
