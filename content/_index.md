@@ -69,8 +69,8 @@ Most of my free time goes into the terminal. I read more documentation than fict
 
 - My blogs → [```  ```](/blog)
 - My nanologs → [```  ```](/nanolog)
-- My dotfiles → [``` 󰉋 ```]("https://github.com/arkovyx/dotfiles")
-- My custom quickshell configs, Tzeuk → [``` 󰉋 ```]("https://github.com/arkovyx/tzeuk")
+- My dotfiles → [``` 󰉋 ```](https://github.com/arkovyx/dotfiles)
+- My custom quickshell configs, Tzeuk → [``` 󰉋 ```](https://github.com/arkovyx/tzeuk)
 
 ---
 
